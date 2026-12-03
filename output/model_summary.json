@@ -1,0 +1,24 @@
+{
+  "dataset_rows": 4424,
+  "dataset_columns": 37,
+  "eligible_predictor_count": 24,
+  "excluded_post_enrolment_predictor_count": 12,
+  "train_rows": 3539,
+  "test_rows": 885,
+  "random_seed": 42,
+  "cross_validation_folds": 5,
+  "model_selection_metric": "macro-F1",
+  "selected_model": "Random Forest",
+  "best_cross_validation_macro_f1": 0.5821792228237879,
+  "selected_model_parameters": {
+    "model__class_weight": "balanced",
+    "model__max_depth": 10,
+    "model__max_features": "log2",
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 10,
+    "model__n_estimators": 300
+  },
+  "python_version": "3.13.5",
+  "pandas_version": "2.2.3",
+  "scikit_learn_version": "1.8.0"
+}

@@ -1,0 +1,4 @@
+Model,Best CV macro-F1,Best parameters
+Random Forest,0.5821792228237879,"{""model__class_weight"": ""balanced"", ""model__max_depth"": 10, ""model__max_features"": ""log2"", ""model__min_samples_leaf"": 1, ""model__min_samples_split"": 10, ""model__n_estimators"": 300}"
+Logistic Regression,0.5714773972739543,"{""model__C"": 0.1, ""model__class_weight"": ""balanced""}"
+Decision Tree,0.513450908007486,"{""model__class_weight"": ""balanced"", ""model__criterion"": ""entropy"", ""model__max_depth"": 10, ""model__min_samples_leaf"": 1, ""model__min_samples_split"": 10}"
